@@ -1,0 +1,19 @@
+{
+  "name": "connecthub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ConnectHub - Full-stack real-time social media platform served on a single port with React, Vite, TypeScript, Tailwind CSS, Express, Supabase, and WebRTC.",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "typecheck": "npm --prefix client run typecheck",
+    "start": "node server/src/index.js",
+    "dev": "npm run build && npm start",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "test": "npm --prefix server test && npm --prefix client test"
+  }
+}

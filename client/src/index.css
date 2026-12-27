@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #f8f9fb;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f1f3f7;
+    --text-primary: #111827;
+    --text-secondary: #6b7280;
+    --border-hairline: #e5e7eb;
+  }
+
+  .dark {
+    --bg-canvas: #0b0d12;
+    --bg-surface: #12151e;
+    --bg-subtle: #191d29;
+    --text-primary: #f3f4f6;
+    --text-secondary: #9ca3af;
+    --border-hairline: #232838;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Authentic, restrained social media surfaces and accents */
+.ch-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+}
+
+.ch-glass {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.dark .ch-glass {
+  background-color: #12151e;
+  border: 1px solid #232838;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.ch-btn-primary,
+.ch-btn-vibrant {
+  background-color: #4f46e5;
+  color: #ffffff;
+  transition: background-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+  box-shadow: 0 1px 2px rgba(79, 70, 229, 0.25);
+}
+
+.ch-btn-primary:hover,
+.ch-btn-vibrant:hover {
+  background-color: #4338ca;
+}
+
+.ch-btn-primary:active,
+.ch-btn-vibrant:active {
+  transform: scale(0.99);
+}
+
+.ch-gradient-primary {
+  background-color: #4f46e5;
+}
+
+.ch-gradient-electric {
+  background: linear-gradient(135deg, #1e293b 0%, #312e81 100%);
+}
+
+.ch-gradient-text {
+  color: #4f46e5;
+}
+
+.dark .ch-gradient-text {
+  color: #818cf8;
+}
+
+/* Story avatar rings only */
+.ch-story-ring {
+  background: linear-gradient(45deg, #f59e0b, #e11d48, #6366f1);
+}
+
+.ch-story-ring-close {
+  background: linear-gradient(45deg, #10b981, #059669);
+}
+
+/* Clean Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 114, 128, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 114, 128, 0.55);
+}
